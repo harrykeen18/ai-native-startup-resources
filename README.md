@@ -9,7 +9,7 @@ A curated list of AI-powered tools and resources for running an early-stage star
 | Resource | Description |
 |----------|-------------|
 | [Validator MCP Server](https://github.com/harrykeen18/validator) | MCP server that coaches founders through idea validation — structured customer discovery, hypothesis testing, and pivot detection. |
-| [LinkedIn MCP Server](https://github.com/anthropics/linkedin-mcp) | Search people, companies, and jobs on LinkedIn directly from Claude to research your market and competitors. |
+| [LinkedIn MCP Server](https://github.com/stickerdaniel/linkedin-mcp-server) | Search people, companies, and jobs on LinkedIn directly from Claude to research your market and competitors. |
 
 ## 💻 Development
 
@@ -28,7 +28,7 @@ A curated list of AI-powered tools and resources for running an early-stage star
 
 | Resource | Description |
 |----------|-------------|
-| [LinkedIn MCP Server](https://github.com/anthropics/linkedin-mcp) | Use Claude to search for prospects, research company profiles, and find the right people to talk to. |
+| [LinkedIn MCP Server](https://github.com/stickerdaniel/linkedin-mcp-server) | Use Claude to search for prospects, research company profiles, and find the right people to talk to. |
 
 ## ⚖️ Legal
 
