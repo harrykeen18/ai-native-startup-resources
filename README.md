@@ -8,6 +8,7 @@ A curated list of AI-powered tools and resources for running an early-stage star
 
 | Resource | Description |
 |----------|-------------|
+| [IdeaHunter](https://ideahunter.today/) | AI research for finding demand-backed app and micro-SaaS ideas before building. |
 | [Validator MCP Server](https://github.com/harrykeen18/validator) | MCP server that coaches founders through idea validation — structured customer discovery, hypothesis testing, and pivot detection. |
 | [LinkedIn MCP Server](https://github.com/stickerdaniel/linkedin-mcp-server) | Search people, companies, and jobs on LinkedIn directly from Claude to research your market and competitors. |
 
